@@ -1,0 +1,6 @@
+.DS_Store
+.memo-*/
+.zip-*/
+__pycache__/
+/charts/自制谱/
+/charts/packages/自制谱.zip
